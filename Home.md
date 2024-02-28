@@ -1,0 +1,27 @@
+Welcome to the food-waste-game wiki!
+
+Home
+- Brief game description
+- Link to "Gameplay Guide"
+- Recent updates or announcements
+
+Gameplay Guide
+- Objective
+- Dish Preparation
+- Guest Matching
+- Scoring and Level Progression
+
+Character Profiles
+- Image and fun bios of each animal
+
+Educational Content
+- Food waste facts
+- Sustainability tips
+
+Development Roadmap
+- Planned features list
+- Estimated timeline (if applicable)
+
+How To Contribute
+- Code style guidelines
+- Contact methods
