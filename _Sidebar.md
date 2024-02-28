@@ -1,4 +1,4 @@
-* Home
+* [Home](https://github.com/pandaxin8/food-waste-game/wiki)
   * [Brief game description](https://github.com/pandaxin8/food-waste-game/wiki/Brief-game-description)
   * Link to "Gameplay Guide"
   * Recent updates or announcements
