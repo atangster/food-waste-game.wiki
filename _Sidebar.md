@@ -19,7 +19,7 @@
 * Development Roadmap
   * Planned features list
   * [Basic UI structure](https://github.com/pandaxin8/food-waste-game/wiki/Basic-UI-structure)
-  * Game Design Document
+  * [Game Design Document](https://github.com/pandaxin8/food-waste-game/wiki/Game-Design-Document)
   * Estimated timeline (if applicable)
 
 * How To Contribute
