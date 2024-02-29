@@ -21,11 +21,21 @@
 > 3. Players drag and drop ingredients into the preparation area to build a dish.
 > 4. Dishes are submitted, checking against guest needs, and generating a score impact.
 
-
-
 2. Guest Interaction
 * Guest profiles: display a limited number of guest profiles with basic information like dietary needs and preferred dishes
 * Feedback system: provide simple feedback when a dish is served, such as correct or incorrect, with minimal animations or effects
+
+Update
+> * **Guest Profiles:** `GuestProfileWidget` displays guest dietary restrictions and hints at preferences
+> * **Feedback mechanism:** `_showFeedback` function in `GameState` uses Snackbars to communicate "Correct" or "Try again!"
+> * Testable Game loop: Players can now:
+>   1. View guest needs
+>   2. Assemble dishes from ingredients
+>   3. Receive basic feedback after submitting a dish
+
+> Next steps:
+> * Test engagement: do players find the dish creation and feedback loop fun?
+> * Gather feedback: get early player input on what kind of scoring/difficulty progression feels most rewarding
 
 3. UI/UX
 * Main menu: start with very basic menu with options to begin game or quit
