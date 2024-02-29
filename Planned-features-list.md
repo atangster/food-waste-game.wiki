@@ -4,6 +4,25 @@
 * Dish matching logic: fundamental part of game. Ability to match dishes with guest preferences and dietary restrictions
 * Ingredient selection: players should be able to select ingredients for dishes, even if it's just from a simple list or grid to start with
 
+> Update
+>
+> **Dish Matching**
+> * Dietary restrictions: `doesSatisfyDietaryRestrictions` function to check that dishes comply with guest restrictions.
+> * Calorie Matching: `calculateCalorieScore` provides the foundation for evaluating how well a dish suits a guest's calorie goals.
+> * Scoring: `submitDish` function implements a base scoring system that rewards matching guests with dishes.
+>
+> **Ingredient Selection**
+> * Draggable Ingredients: `IngredientWidget` is set up with `Draggable`, allowing users to interact with ingredients.
+> * Preparation Area: `PreparationArea` with `DragTarget` functionality to let players assemble their dishes from selected ingredients.
+>
+> This is solid for an MVP, as it allows for the following core gameplay loop:
+> 1. Players view guest profiles with dietary restrictions and preferences.
+> 2. They select ingredients from the available options.
+> 3. Players drag and drop ingredients into the preparation area to build a dish.
+> 4. Dishes are submitted, checking against guest needs, and generating a score impact.
+
+
+
 2. Guest Interaction
 * Guest profiles: display a limited number of guest profiles with basic information like dietary needs and preferred dishes
 * Feedback system: provide simple feedback when a dish is served, such as correct or incorrect, with minimal animations or effects
